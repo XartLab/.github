@@ -2,7 +2,7 @@
 
 适用于 XartLab 下所有仓库。依据：GitHub 官方的仓库最佳实践、Well-Architected 治理建议、Rulesets 文档，加上我们自己踩过的坑。每个仓库只在自己的 `AGENTS.md` 里写和这里不同的部分。
 
-用 `tools/repo-audit.sh <owner/repo>...` 逐项核对，输出是一张表。
+用 `tools/repo-audit.sh <owner/repo>...` 逐项核对，输出是一张表。命名见 [naming.md](naming.md)，免费账号怎么用满见 [free-plan.md](free-plan.md)，新仓库骨架见 `templates/repo-skeleton/`。
 
 ## 一、新仓库的最低配置
 
@@ -26,7 +26,7 @@
 
 ## 三、分支
 
-命名：`<类型>/<票号>-<短横线英文>`，类型只用下面这些。
+命名：`<类型>/<票号>-<短横线英文>`，是 Conventional Branch 的子集加票号（详见 [naming.md](naming.md)），类型只用下面这些。
 
 | 前缀 | 用途 | 生命周期 |
 | --- | --- | --- |

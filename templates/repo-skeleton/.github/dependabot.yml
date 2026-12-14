@@ -1,0 +1,8 @@
+# 用 Renovate 的仓库删掉这个文件，保留 renovate.json。
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+  # 再按仓库用到的包管理器加一段：npm、cargo、pip 等。
