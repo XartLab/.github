@@ -1,0 +1,20 @@
+name: 功能
+description: 想要的新功能或改进
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 要解决什么问题
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 想怎么做
+      description: 有现成的参考实现请写出处与许可证
+  - type: textarea
+    id: done
+    attributes:
+      label: 怎样算做完
+      description: 一条能判定的验收条件
