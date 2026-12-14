@@ -42,7 +42,7 @@
 [脚注]
 ```
 
-- 类型：`feat`（对应 SemVer 的次版本）、`fix`（修订版本）；其他按 Angular 约定用 `docs` `chore` `ci` `test` `refactor` `perf` `build` `style` `revert`，对版本号没有影响。
+- 类型：`feat`（对应 SemVer 的次版本）、`fix`（修订版本）；其他按 Angular 约定用 `docs` `chore` `ci` `test` `refactor` `perf` `build` `style` `revert`，对版本号没有影响；再加我们自己的 `batch`（整批合并的 PR）。
 - 破坏性改动：类型后加 `!`，或脚注写 `BREAKING CHANGE:`，对应主版本。
 - 我们 squash 合并，**PR 标题就是 main 上那条提交**，所以 PR 标题按这个格式写；分支里的零碎提交不强求。
 - 描述用中文，一句话，不加句号。
