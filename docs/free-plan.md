@@ -11,7 +11,7 @@
 | Issue 表单、PR 模板、标签、Projects、Discussions、Wiki | 全部免费；通用的放组织 `.github` 仓库，各仓库继承 |
 | 仓库模板（Template repository） | 把 `templates/repo-skeleton/` 的内容做成模板仓库，新仓库一键生成 |
 | GitHub Actions | 私有仓库每月有一份免费额度（具体数字文档在改，不要硬记）；**自建 runner 不计费**，所以 CI 放自己机器上跑，这也是本地 CI 的依据 |
-| 密钥扫描 | 私有仓库的官方密钥扫描要付费，用 gitleaks 顶：本机提交前钩子加 CI 里各跑一遍，两个仓库已有 `scripts/ci/gitleaks.sh` |
+| 密钥扫描 | 私有仓库的官方密钥扫描要付费，用 gitleaks 顶：本机提交前钩子加 CI 里各跑一遍，KATANAview 已有 `scripts/ci/gitleaks.sh`，其他仓库照抄 |
 
 ## 免费用不了的（私有仓库）
 
@@ -22,7 +22,7 @@
 
 1. 约定写进文档：main 只经 PR，不直推、不强推（见 repo-standard.md）。
 2. **定期查**：`tools/main-direct-push.sh owner/repo` 列出 main 最近没走 PR 的提交；`tools/repo-audit.sh` 看设置漂移。让定时任务或合并机器人每天跑一次，发现就开 `area:infra` 票。
-3. 本地钩子拦：提交前钩子拒绝在 `main` 上直接提交，推送前钩子拒绝强推 main。钩子随仓库带，装依赖时自动安装。
+3. 本地钩子拦（待做）：可以加提交前钩子拒绝在 `main` 上直接提交、推送前钩子拒绝强推 main，随仓库带，装依赖时自动安装。KATANAview 已有 DCO 钩子的装法可以照用。
 4. 重要的东西别放在能被一手改坏的地方：发布产物和工作流由单一负责人改，CODEOWNERS 虽然不强制，也能让 PR 页自动点名审阅人。
 
 ## 公开仓库的待遇更好
